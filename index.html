@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>보이스피 꼼짝마! - 보이스피싱 예방 퀴즈</title>
+    <title>보이스피싱 꼼짝마! - 보이스피싱 예방 퀴즈</title>
     <script type="importmap">
 {
   "imports": {
@@ -12,8 +12,10 @@
     "react-dom": "https://esm.sh/react-dom@18.2.0",
     "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
     "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
     "react/": "https://esm.sh/react@^19.2.4/",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.4",
+    "vite": "https://esm.sh/vite@^7.3.1"
   }
 }
 </script>
@@ -28,5 +30,7 @@
 </head>
 <body>
     <div id="root"></div>
+    <!-- index.tsx 파일을 모듈로 호출합니다. -->
+    <script type="module" src="/index.tsx"></script>
 </body>
 </html>
