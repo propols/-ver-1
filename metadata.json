@@ -1,0 +1,8 @@
+{
+  "name": "보이스피싱 꼼짝마!",
+  "description": "20가지 실제 사례 기반 퀴즈로 배우는 보이스피싱 예방 및 안전지수 측정 앱입니다.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
